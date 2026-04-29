@@ -21,6 +21,11 @@ public class UsuarioController {
         return usuarioService.getUsuarios();
     }
     
+    // 🔍 Obtener usuario por ID
+    @GetMapping("/{id}")
+    public Usuario obtenerUsuarioPorId(@PathVariable int id){
+        return usuarioServices.getUsuarioById(id);
+    }
 
 
 
